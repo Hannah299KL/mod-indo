@@ -4,6 +4,15 @@
    gambar: nama file di folder img (ukuran 16:9). */
 const MODS = [
   {
+    id: "just-cause-3", judul: "Just Cause 3", gambar: "jc3.jpg",
+    nexus: "https://www.nexusmods.com/justcause3/mods/51",
+    isi: "Subtitle cerita utama, side mission, radio, celotehan warga, menu, HUD, tujuan misi, dan 3 DLC.",
+    untuk: "Steam, build 20206564", versi: "1.0", ukuran: "7,9 MB",
+    penting: "Wajib isi Launch Options di Steam. Tanpa itu mod nggak kebaca dan game tetap English.",
+    pasang: ["Tutup game.", "Ekstrak zip, copy folder indo_win64 ke folder game, sejajar dengan JustCause3.exe.", "Di Steam: klik kanan Just Cause 3 > Properties > General > Launch Options, lalu isi (titik di ujung ikut): --vfs-archive indo_win64 --vfs-archive patch_win64 --vfs-archive archives_win64 --vfs-fs .", "Main pakai bahasa English, nyalakan Subtitles."],
+    copot: "Kosongkan Launch Options, lalu hapus folder indo_win64. File asli game nggak diubah."
+  },
+  {
     id: "alan-wake-2", judul: "Alan Wake 2", gambar: "aw2.jpg",
     nexus: "https://www.nexusmods.com/alanwake2/mods/109",
     isi: "Cerita utama sampai tamat, DLC Night Springs dan The Lake House, halaman naskah, dokumen, dan menu.",
@@ -79,6 +88,7 @@ const MODS = [
 
 /* Layar besar di atas: screenshot asli yang ada teks Indonesianya. id harus sama dengan daftar di atas. */
 const LAYAR = [
+  { id: "just-cause-3", nama: "Just Cause 3", gambar: "layar-jc3.jpg", teks: "Mario: Ini benar-benar gila!" },
   { id: "god-eater-3", nama: "GOD EATER 3", gambar: "layar-ge3.jpg", teks: "Gw khawatir... Gw dengar lo dan Phym tersesat..." },
   { id: "alan-wake-2", nama: "Alan Wake 2", gambar: "layar-aw2.jpg", teks: "Kita semua datang ke sebuah cerita dengan harapan dan dugaan, mencari jawaban." },
   { id: "lego-marvel", nama: "LEGO Marvel", gambar: "layar-marvel.jpg", teks: "Iron Man: Maaf, bro peselancar, tapi lo bakal jatuh." },
